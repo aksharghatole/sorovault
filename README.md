@@ -46,7 +46,7 @@ a deployer (SoroForge) and a simulator (SoroProbe).
 ##What it does
 
 - **Register** a contract by ID — fetch its WASM, decode the interface, store it
-- **Search** the registry by contract ID or name
+- **Search** the registry by contract ID; contract names are not populated yet (see [open ground](#open-ground))
 - **Serve** the decoded ABI as JSON: functions, arguments, return types, UDTs, events
 - **Version** interfaces — when a contract is upgraded, the prior interface is kept
 - **Find the contracts that share a WASM** — the question a vulnerability in a
