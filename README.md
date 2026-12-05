@@ -43,7 +43,7 @@ $ curl -s localhost:8080/api/contracts/CDZZ…4PAN | jq '.interface.functions[].
 It is the discovery layer for contract interfaces, and the natural companion to
 a deployer (SoroForge) and a simulator (SoroProbe).
 
-##What it does
+## What it does
 
 - **Register** a contract by ID — fetch its WASM, decode the interface, store it
 - **Search** the registry by contract ID; contract names are not populated yet (see [open ground](#open-ground))
