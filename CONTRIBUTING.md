@@ -80,19 +80,16 @@ For example, to add an optional field to the API response for contracts, inspect
 
 ## Good first issues
 
-These are real gaps, roughly easiest first:
+Start with the current open ground in the [README](README.md#open-ground).
+Contract-name resolution is still an open gap: the `contracts.name` field and
+browse UI support names, but registration does not populate them yet. The
+main design question is which trustworthy source should supply a name.
 
-1. **Populate `contracts.name`.** The column and the UI already handle it;
-   nothing writes it. Deciding *where* a name comes from is most of the work.
-2. **A background refresh poller.** Loop over registered contracts calling
-   `registry.Refresh`, on an interval from the environment.
-3. **Search across function and type names.** Today search is a substring match
-   on contract ID and name. Reaching into the stored jsonb would make the
-   registry far more useful.
-4. **Codegen from the ABI.** The big one — see
-   [open ground](README.md#open-ground). Typed clients generated from
-   `GET /api/contracts/{id}`. This is a substantial project and deserves an
-   issue to discuss the approach before code.
+The background refresh poller, interface-symbol and documentation search, and
+typed-client generation already exist. Before picking another project, check
+the current README and open pull requests so that this guide stays aligned
+with the code.
+
 
 For example, to register a contract via the API when tackling a task:
 
